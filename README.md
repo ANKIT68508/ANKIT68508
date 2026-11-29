@@ -27,3 +27,21 @@
 
 - LinkedIn : www.linkedin.com/in/ankit-undefined-5ba795430
 - Email : a21968508@gmail.com
+---
+
+## Repository Index
+
+| Repository | Description | Tech Stack | Status |
+|------------|-------------|------------|--------|
+| [cse103-lab-LAB3](https://github.com/ANKIT68508/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
+| [ANKIT68508](https://github.com/ANKIT68508/ANKIT68508) | Profile README and portfolio index | Markdown | Active |
+
+---
+
+## Learning Roadmap
+
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
+
+## Progress Tracker
+
+See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
