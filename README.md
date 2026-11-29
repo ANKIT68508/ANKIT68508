@@ -25,7 +25,7 @@
 
 ## Connect With Me
 
-- LinkedIn : www.linkedin.com/in/ankit-5ba795430
+- LinkedIn : www.linkedin.com/in/ankit-ankit-5ba795430
 - Email : a21968508@gmail.com
 ---
 
